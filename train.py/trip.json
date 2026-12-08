@@ -1,0 +1,15 @@
+{
+    "destination": "Praga",
+    "days": 7,
+    "daily_allowance": 50,
+    "tickets": [
+        {
+            "title": "gold_htl",
+            "price": 500
+        },
+        {
+            "title": "bronze_htl",
+            "price": 250
+        }
+    ]
+}
